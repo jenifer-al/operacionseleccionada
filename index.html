@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>OPERACIÓN SELECCIONADA</title>
+    <style>
+  /* Forzamos el color del placeholder en todos los navegadores */
+  .input-personalizado::placeholder {
+    color: #fb923c !important; /* Este es el naranja-400 */
+    opacity: 1 !important;
+
+    /* Internet Explorer 10-11 */
+  .input-personalizado:-ms-input-placeholder {
+    color: #fb923c !important;
+  }
+
+  /* Microsoft Edge */
+  .input-personalizado::-ms-input-placeholder {
+    color: #fb923c !important;
+  }
+
+
+  }
+</style>
+
+
+
+</head>
+<body class="container w-5/6 mx-auto bg-amber-50 ">
+
+
+    <details>
+            <summary class="bg-amber-300 text-white font-bold">4.5. Ejecutar operación seleccionada</summary>
+            <p>
+
+                Haz un programa que pregunte al usuario/a dos número y un operador usando el control select de formulario:
+
+                 Al final. el programa debe imprimir por pantalla el resultado de realizar la operación que contenga el operador.
+
+
+               
+            </p>
+
+
+    </details>
+
+        <div class=" flex items-center gap-3 border-2  w-3/4    p-3 mt-2 rounded-2xl bg-amber-100 border-amber-400 ">
+
+                
+
+                <input  class="border-2 text-sm  rounded-2xl  border-amber-400  bg-amber-100  text-center text-orange-400 font-extrabold  input-personalizado focus:outline-none  "  type="number" id="numero" placeholder="Escribe un numero">
+
+
+                <input  class="border-2 text-sm  rounded-2xl  border-amber-400 text-center  text-orange-400  bg-amber-100 font-bold input-personalizado focus:outline-none  "  type="number" id="numerodos" placeholder ="Escribe otro numero"  >
+                
+
+                <select class="  border-2 text-sm  rounded-2xl  border-amber-400  text-center  bg-amber-100     text-orange-400  font-extrabold " id="operador" name="operador">
+
+                    <option value="suma">suma</option>
+                    <option value="resta">resta</option>
+                    <option value="multiiplicacion">multiplicación</option>
+                    <option value="division">división</option>
+
+
+                </select>
+
+                <button class="px-1 border-2 rounded-2xl  border-amber-400 text-white font-bold bg-amber-300 cursor-pointer transition-all duration-500 ease-in-out  hover:bg-orange-300 hover:shadow-md hover:shadow-orange-500 " type="button" onclick="calcular()">CALCULAR</button>
+
+                <p class=" text-orange-600 font-bold whitespace-nowrap  text-xs " id="resultado"></p>
+
+
+
+            </div>      
+
+
+
+
+   <script src="js/seleccionada.js"></script>
+    
+</body>
+</html>
